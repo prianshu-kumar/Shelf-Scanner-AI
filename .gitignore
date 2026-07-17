@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+.idea/
+.vscode/
+
+runs/
+logs/
+
+*.pt
+*.pth
+
+.DS_Store
