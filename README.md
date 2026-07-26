@@ -201,8 +201,6 @@ Detected Books
 4. Rich Dad Poor Dad
 ```
 
-> *(Replace this section with screenshots after uploading your results.)*
-
 ---
 
 # 📌 Future Improvements
